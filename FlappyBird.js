@@ -93,6 +93,11 @@ document.addEventListener("keydown", function(event){
     }
 })
 
+document.addEventListener("mousedown", function){
+        Gravity -= 4;
+        flyAudio.play()
+})
+
 function reload(){
     score = 0
     scr.innerHTML = 'Score : ' + score
