@@ -93,10 +93,12 @@ document.addEventListener("keydown", function(event){
     }
 })
 
-cvs.addEventListener("mousedown", function(){
-        Gravity -= 4;
-        flyAudio.play()
-})
+cvs.addEventListener("mousedown", Jump)
+
+function Jump(){
+    Gravity -= 4;
+    flyAudio.play()
+}
 
 function reload(){
     score = 0
